@@ -1,0 +1,138 @@
+{
+  "props": {
+    "pageProps": {
+      "state": {
+        "data": {
+          "entity": {
+            "type": "track",
+            "name": "Leave Me Alone",
+            "uri": "spotify:track:6XqByEYtFrbH2OPwQuGn8q",
+            "id": "6XqByEYtFrbH2OPwQuGn8q",
+            "title": "Leave Me Alone",
+            "artists": [
+              {
+                "name": "Chris Brown",
+                "uri": "spotify:artist:7bXgB6jMjp9ATFy66eO08Z"
+              }
+            ],
+            "releaseDate": {
+              "isoString": "2026-05-08T00:00:00Z"
+            },
+            "duration": 363709,
+            "isPlayable": true,
+            "playabilityReason": "PLAYABLE",
+            "isExplicit": false,
+            "isNineteenPlus": false,
+            "contentRatings": {
+              "labels": []
+            },
+            "audioPreview": {
+              "url": "https://p.scdn.co/mp3-preview/e8d4808836616c77a0dcf44578c84ba74d936ae0"
+            },
+            "hasVideo": false,
+            "relatedEntityUri": "spotify:artist:7bXgB6jMjp9ATFy66eO08Z",
+            "visualIdentity": {
+              "backgroundBase": {
+                "alpha": 255,
+                "blue": 44,
+                "green": 80,
+                "red": 100
+              },
+              "backgroundTintedBase": {
+                "alpha": 255,
+                "blue": 9,
+                "green": 47,
+                "red": 66
+              },
+              "textBase": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+              },
+              "textBrightAccent": {
+                "alpha": 255,
+                "blue": 255,
+                "green": 255,
+                "red": 255
+              },
+              "textSubdued": {
+                "alpha": 255,
+                "blue": 163,
+                "green": 202,
+                "red": 226
+              },
+              "image": [
+                {
+                  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b28d4d23dc56dc3ceda4b5d",
+                  "maxHeight": 300,
+                  "maxWidth": 300
+                },
+                {
+                  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000048514b28d4d23dc56dc3ceda4b5d",
+                  "maxHeight": 64,
+                  "maxWidth": 64
+                },
+                {
+                  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2734b28d4d23dc56dc3ceda4b5d",
+                  "maxHeight": 640,
+                  "maxWidth": 640
+                }
+              ]
+            }
+          },
+          "embeded_entity_uri": "spotify:track:6XqByEYtFrbH2OPwQuGn8q",
+          "defaultAudioFileObject": {
+            "passthrough": "NONE"
+          }
+        },
+        "settings": {
+          "rtl": false,
+          "session": {
+            "accessToken": "BQDsDCJ-Tm47CJRNCzGzGK38W0t2bDtRt0XSscch7f4HNKnQXepj_Jqa2e8Kk-s1rV4kd-FBlTdggth2sdN7YjbzuwG9iooLVVj6odBctGbhb622F-UoVG4WcnFMmCoWVruNS-rzk3k",
+            "accessTokenExpirationTimestampMs": 1780854471667,
+            "isAnonymous": true
+          },
+          "entityContext": "track",
+          "clientId": "ab9ad0d96a624805a7d51e8868df1f97",
+          "isMobile": false,
+          "isSafari": true,
+          "isIOS": false,
+          "isTablet": false,
+          "isDarkMode": false
+        },
+        "machineState": {
+          "initialized": false,
+          "showOverflowMenu": false,
+          "playbackMode": "unknown",
+          "currentPreviewTrackIndex": 0,
+          "platformSupportsEncryptedContent": false
+        }
+      },
+      "config": {
+        "correlationId": "24b935ba001bb81e6eac232d53506c42",
+        "clientId": "ab9ad0d96a624805a7d51e8868df1f97",
+        "restrictionId": "",
+        "strings": {
+          "en": {
+            "translation": {}
+          }
+        },
+        "locale": "en"
+      },
+      "_sentryTraceData": "48c8855f9d4a168668c4517a00dc97ea-4b10bca953d43d5b-0",
+      "_sentryBaggage": "sentry-environment=production,sentry-release=f67739aae8009fc689306ab72826ebf29d65a5c2,sentry-public_key=4cc707ab12ea4779b417479c0550a5cb,sentry-trace_id=48c8855f9d4a168668c4517a00dc97ea,sentry-org_id=22381,sentry-sampled=false,sentry-sample_rand=0.5751193739196723,sentry-sample_rate=0"
+    },
+    "__N_SSP": true
+  },
+  "page": "/track/[id]",
+  "query": {
+    "id": "6XqByEYtFrbH2OPwQuGn8q"
+  },
+  "buildId": "af53fd8e-5ff6-4546-bbbd-1596b3f38d2e",
+  "assetPrefix": "https://embed-cdn.spotifycdn.com",
+  "isFallback": false,
+  "isExperimentalCompile": false,
+  "gssp": true,
+  "scriptLoader": []
+}
